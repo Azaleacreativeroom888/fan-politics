@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>政治学ノート | 勉強サイト</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Old+Mincho:wght@400;700;900&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#17254a;
+  --navy-deep:#0f1a36;
+  --gray-900:#3a3f4a;
+  --gray-600:#6b7280;
+  --gray-300:#c4c8d0;
+  --gray-100:#e9ebef;
+  --paper:#f3f4f6;
+  --serif:"Zen Old Mincho","Hiragino Mincho ProN","Yu Mincho",serif;
+  --sans:"Zen Kaku Gothic New","Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);background:var(--paper);color:var(--gray-900);line-height:1.8}
+a{color:inherit}
+a:focus-visible{outline:3px solid #8fa6e0;outline-offset:3px}
+
+/* header */
+header{background:var(--navy-deep);color:#fff}
+.bar{max-width:960px;margin:0 auto;padding:14px 20px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px}
+.logo{font-family:var(--serif);font-weight:900;font-size:1.25rem;text-decoration:none;letter-spacing:.08em}
+nav ul{list-style:none;display:flex;gap:22px;flex-wrap:wrap}
+nav a{text-decoration:none;font-size:.95rem;color:var(--gray-300);padding:4px 0;border-bottom:2px solid transparent}
+nav a:hover,nav a[aria-current]{color:#fff;border-bottom-color:var(--gray-300)}
+
+/* hero */
+.hero{background:linear-gradient(var(--navy-deep),var(--navy));color:#fff;text-align:center;padding:48px 20px 0;overflow:hidden}
+.hero h1{font-family:var(--serif);font-weight:900;font-size:clamp(2rem,6vw,3.2rem);letter-spacing:.14em;line-height:1.3}
+.hero p{margin:14px auto 0;max-width:34em;color:var(--gray-300);font-size:1rem}
+.hero svg{display:block;width:min(100%,720px);height:auto;margin:36px auto 0}
+
+/* sections */
+main{max-width:960px;margin:0 auto;padding:0 20px}
+section{padding:56px 0 8px}
+h2{font-family:var(--serif);font-weight:700;font-size:1.5rem;color:var(--navy);padding-left:14px;border-left:6px solid var(--navy);margin-bottom:22px;line-height:1.4}
+.lead{max-width:40em}
+
+.themes{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;list-style:none}
+.themes li{background:#fff;border-top:4px solid var(--navy);padding:16px 18px}
+.themes b{display:block;font-family:var(--serif);font-size:1.1rem;color:var(--navy)}
+.themes span{font-size:.9rem;color:var(--gray-600)}
+
+.posts{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.post{background:#fff;padding:18px 20px;border-left:4px solid var(--gray-300)}
+.post time{font-size:.85rem;color:var(--gray-600)}
+.post p{margin-top:4px}
+.more{display:inline-block;margin-top:16px;color:var(--navy);font-weight:700}
+
+.col-card{background:var(--gray-100);padding:24px;display:flex;gap:20px;align-items:center;flex-wrap:wrap}
+.col-card p{flex:1 1 280px}
+
+footer{margin-top:64px;background:var(--navy-deep);color:var(--gray-300);text-align:center;padding:28px 20px;font-size:.85rem}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="bar">
+    <a class="logo" href="index.html">政治学ノート</a>
+    <nav aria-label="メインメニュー">
+      <ul>
+        <li><a href="index.html" aria-current="page">ホーム</a></li>
+        <li><a href="blog.html">勉強ログ</a></li>
+        <li><a href="column.html">コラム</a></li>
+        <li><a href="about.html">このサイトについて</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <h1>政治学ノート</h1>
+  <p>ニュースの向こう側にある仕組みを、自分のペースで学ぶ勉強サイトです。</p>
+
+  <svg viewBox="0 0 600 230" role="img" aria-label="国会議事堂のイラスト">
+    <defs>
+      <pattern id="win" width="12" height="18" patternUnits="userSpaceOnUse">
+        <rect x="3" y="4" width="6" height="10" fill="#17254a"/>
+      </pattern>
+    </defs>
+    <!-- 左右の翼 -->
+    <rect x="70" y="128" width="180" height="52" fill="#b9bfc9"/>
+    <rect x="350" y="128" width="180" height="52" fill="#b9bfc9"/>
+    <rect x="70" y="128" width="180" height="52" fill="url(#win)"/>
+    <rect x="350" y="128" width="180" height="52" fill="url(#win)"/>
+    <!-- 両端の張り出し -->
+    <rect x="46" y="108" width="52" height="72" fill="#cdd1d9"/>
+    <rect x="502" y="108" width="52" height="72" fill="#cdd1d9"/>
+    <rect x="46" y="102" width="52" height="6" fill="#9aa1ad"/>
+    <rect x="502" y="102" width="52" height="6" fill="#9aa1ad"/>
+    <rect x="52" y="118" width="40" height="50" fill="url(#win)"/>
+    <rect x="508" y="118" width="40" height="50" fill="url(#win)"/>
+    <!-- 中央棟 -->
+    <rect x="236" y="104" width="128" height="76" fill="#cdd1d9"/>
+    <polygon points="230,104 300,84 370,104" fill="#9aa1ad"/>
+    <g fill="#e9ebef">
+      <rect x="248" y="112" width="8" height="68"/><rect x="266" y="112" width="8" height="68"/>
+      <rect x="284" y="112" width="8" height="68"/><rect x="308" y="112" width="8" height="68"/>
+      <rect x="326" y="112" width="8" height="68"/><rect x="344" y="112" width="8" height="68"/>
+    </g>
+    <!-- 中央塔（階段状のピラミッド屋根） -->
+    <rect x="268" y="66" width="64" height="40" fill="#b9bfc9"/>
+    <rect x="268" y="66" width="64" height="40" fill="url(#win)" opacity=".7"/>
+    <rect x="272" y="58" width="56" height="8" fill="#cdd1d9"/>
+    <rect x="279" y="49" width="42" height="9" fill="#b9bfc9"/>
+    <rect x="287" y="41" width="26" height="8" fill="#cdd1d9"/>
+    <rect x="293" y="33" width="14" height="8" fill="#b9bfc9"/>
+    <polygon points="300,14 295,33 305,33" fill="#cdd1d9"/>
+    <!-- 基壇と階段 -->
+    <rect x="30" y="180" width="540" height="10" fill="#9aa1ad"/>
+    <rect x="214" y="190" width="172" height="8" fill="#aab0bb"/>
+    <rect x="196" y="198" width="208" height="8" fill="#9aa1ad"/>
+    <rect x="0" y="206" width="600" height="24" fill="#0f1a36"/>
+  </svg>
+</div>
+
+<main>
+  <section aria-labelledby="about-h">
+    <h2 id="about-h">ここで学んでいること</h2>
+    <p class="lead">政治学の本や授業で学んだことを、ノートがわりに残していきます。むずかしい言葉はできるだけ自分の言葉に直して、あとから読み返せるようにしています。</p>
+  </section>
+
+  <section aria-labelledby="theme-h">
+    <h2 id="theme-h">学習テーマ</h2>
+    <ul class="themes">
+      <li><b>政治思想</b><span>国家や自由、正義をめぐる考え方</span></li>
+      <li><b>日本政治</b><span>国会・内閣・選挙のしくみ</span></li>
+      <li><b>比較政治</b><span>国ごとの制度のちがいを見くらべる</span></li>
+      <li><b>国際政治</b><span>国どうしの関係と秩序</span></li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="blog-h">
+    <h2 id="blog-h">最近の勉強ログ</h2>
+    <div class="posts">
+      <article class="post">
+        <time datetime="2026-10-08">2026.10.08</time>
+        <p>サイトづくりをスタート。まずは国会のしくみから整理していく。</p>
+      </article>
+      <article class="post">
+        <time datetime="2026-10-07">2026.10.07</time>
+        <p>三権分立の復習。立法・行政・司法のつながりを図にまとめたい。</p>
+      </article>
+    </div>
+    <a class="more" href="blog.html">勉強ログをもっと見る</a>
+  </section>
+
+  <section aria-labelledby="col-h">
+    <h2 id="col-h">コラム</h2>
+    <div class="col-card">
+      <p>政治学に関する漫画やイラスト、4コマ、短い小論文を置いています。勉強のあいまに読める軽めの読みものです。</p>
+      <a class="more" style="margin:0" href="column.html">コラムを読む</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>&copy; 2026 政治学ノート</p>
+</footer>
+
+</body>
+</html>
