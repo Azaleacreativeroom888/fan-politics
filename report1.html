@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>政治の人物図鑑 | 政治学ノート</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Old+Mincho:wght@400;700;900&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#17254a;
+  --navy-deep:#0f1a36;
+  --gray-900:#3a3f4a;
+  --gray-600:#6b7280;
+  --gray-300:#c4c8d0;
+  --gray-100:#e9ebef;
+  --paper:#f3f4f6;
+  --serif:"Zen Old Mincho","Hiragino Mincho ProN","Yu Mincho",serif;
+  --sans:"Zen Kaku Gothic New","Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--sans);background:var(--paper);color:var(--gray-900);line-height:1.8}
+a{color:inherit}
+a:focus-visible{outline:3px solid #8fa6e0;outline-offset:3px}
+
+header{background:var(--navy-deep);color:#fff}
+.bar{max-width:960px;margin:0 auto;padding:14px 20px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px}
+.logo{font-family:var(--serif);font-weight:900;font-size:1.25rem;text-decoration:none;letter-spacing:.08em}
+nav ul{list-style:none;display:flex;gap:22px;flex-wrap:wrap}
+nav a{text-decoration:none;font-size:.95rem;color:var(--gray-300);padding:4px 0;border-bottom:2px solid transparent}
+nav a:hover,nav a[aria-current]{color:#fff;border-bottom-color:var(--gray-300)}
+
+.title{background:linear-gradient(var(--navy-deep),var(--navy));color:#fff;text-align:center;padding:40px 20px 44px}
+.title h1{font-family:var(--serif);font-weight:900;font-size:clamp(1.8rem,5vw,2.6rem);letter-spacing:.14em}
+.title p{margin-top:8px;color:var(--gray-300)}
+
+main{max-width:960px;margin:0 auto;padding:36px 20px 0}
+h2{font-family:var(--serif);font-weight:700;font-size:1.4rem;color:var(--navy);padding-left:14px;border-left:6px solid var(--navy);margin:36px 0 18px;line-height:1.4}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px;list-style:none}
+
+.person{background:#fff;border-top:4px solid var(--navy);padding:20px 22px}
+.person h3{font-family:var(--serif);font-size:1.3rem;color:var(--navy);line-height:1.4;margin-bottom:10px}
+.person dl{display:grid;grid-template-columns:5.5em 1fr;gap:4px 12px;font-size:.95rem}
+.person dt{color:var(--gray-600)}
+.person dd{margin:0}
+.person p{margin-top:12px;padding-top:12px;border-top:1px solid var(--gray-100);font-size:.95rem}
+
+.back{display:inline-block;margin-top:32px;color:var(--navy);font-weight:700}
+footer{margin-top:64px;background:var(--navy-deep);color:var(--gray-300);text-align:center;padding:28px 20px;font-size:.85rem}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="bar">
+    <a class="logo" href="index.html">政治学ノート</a>
+    <nav aria-label="メインメニュー">
+      <ul>
+        <li><a href="index.html">ホーム</a></li>
+        <li><a href="blog.html">勉強ログ</a></li>
+        <li><a href="column.html" aria-current="page">コラム</a></li>
+        <li><a href="about.html">このサイトについて</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<div class="title">
+  <h1>政治の人物図鑑</h1>
+  <p>政治学を学ぶ中で出会った人物を、一人ずつ紹介します。</p>
+</div>
+
+<main>
+  <h2>政治思想家</h2>
+  <ul class="grid">
+    <li class="person">
+      <h3>ニッコロ・マキャヴェリ</h3>
+      <dl>
+        <dt>没年</dt><dd>1527年</dd>
+        <dt>大きな出来事</dt><dd>『君主論』を著した</dd>
+        <dt>出身</dt><dd>フィレンツェ共和国（現在のイタリア）</dd>
+      </dl>
+      <p>政治を道徳や宗教から切り離して、現実の力関係から考えた人物です。近代政治学の出発点のひとりとされています。</p>
+    </li>
+    <li class="person">
+      <h3>トマス・ホッブズ</h3>
+      <dl>
+        <dt>没年</dt><dd>1679年</dd>
+        <dt>大きな出来事</dt><dd>『リヴァイアサン』を出版（1651年）</dd>
+        <dt>出身</dt><dd>イングランド</dd>
+      </dl>
+      <p>国家のない状態を「万人の万人に対する闘争」と考え、人びとが契約で強い主権者に従うべきだと論じました。社会契約論の代表的な思想家です。</p>
+    </li>
+    <li class="person">
+      <h3>ジョン・ロック</h3>
+      <dl>
+        <dt>没年</dt><dd>1704年</dd>
+        <dt>大きな出来事</dt><dd>『統治二論』を出版（1689年）</dd>
+        <dt>出身</dt><dd>イングランド</dd>
+      </dl>
+      <p>人は生まれながらに生命・自由・財産の権利を持つと考え、政府が権利を守れないときは抵抗してよいと論じました。のちの民主主義に大きな影響を与えました。</p>
+    </li>
+    <li class="person">
+      <h3>モンテスキュー</h3>
+      <dl>
+        <dt>没年</dt><dd>1755年</dd>
+        <dt>大きな出来事</dt><dd>『法の精神』を出版（1748年）</dd>
+        <dt>出身</dt><dd>フランス</dd>
+      </dl>
+      <p>権力が一か所に集まると自由が失われると考え、立法・行政・司法を分ける三権分立を説きました。現代の憲法にも受けつがれている考え方です。</p>
+    </li>
+    <li class="person">
+      <h3>ジャン＝ジャック・ルソー</h3>
+      <dl>
+        <dt>没年</dt><dd>1778年</dd>
+        <dt>大きな出来事</dt><dd>『社会契約論』を出版（1762年）</dd>
+        <dt>出身</dt><dd>ジュネーヴ共和国（現在のスイス）</dd>
+      </dl>
+      <p>国の主権は人民にあるとして、人びとの一般意志にもとづく政治を唱えました。フランス革命にも影響を与えたといわれています。</p>
+    </li>
+    <li class="person">
+      <h3>マックス・ヴェーバー</h3>
+      <dl>
+        <dt>没年</dt><dd>1920年</dd>
+        <dt>大きな出来事</dt><dd>講演「職業としての政治」を行った（1919年）</dd>
+        <dt>出身</dt><dd>ドイツ</dd>
+      </dl>
+      <p>国家を「正当な暴力の独占を主張する組織」ととらえ、政治家に必要な資質を論じました。政治学と社会学の両方で読まれる学者です。</p>
+    </li>
+  </ul>
+
+  <h2>日本の政治家</h2>
+  <ul class="grid">
+    <li class="person">
+      <h3>伊藤博文</h3>
+      <dl>
+        <dt>没年</dt><dd>1909年</dd>
+        <dt>大きな出来事</dt><dd>初代内閣総理大臣になった（1885年）</dd>
+        <dt>出身</dt><dd>周防国（現在の山口県）</dd>
+      </dl>
+      <p>内閣制度をつくり、大日本帝国憲法の起草を中心になって進めました。日本の近代的な政治制度の土台をつくった人物です。</p>
+    </li>
+    <li class="person">
+      <h3>原敬</h3>
+      <dl>
+        <dt>没年</dt><dd>1921年</dd>
+        <dt>大きな出来事</dt><dd>本格的な政党内閣をつくった（1918年）</dd>
+        <dt>出身</dt><dd>盛岡藩（現在の岩手県）</dd>
+      </dl>
+      <p>爵位を持たない衆議院議員として首相になり、「平民宰相」と呼ばれました。政党政治が育つきっかけをつくりましたが、在任中に暗殺されました。</p>
+    </li>
+    <li class="person">
+      <h3>吉田茂</h3>
+      <dl>
+        <dt>没年</dt><dd>1967年</dd>
+        <dt>大きな出来事</dt><dd>サンフランシスコ平和条約に調印した（1951年）</dd>
+        <dt>出身</dt><dd>東京</dd>
+      </dl>
+      <p>戦後の日本で長く首相を務め、占領からの独立と、安全保障や経済を重視する進路を決めました。この路線は「吉田ドクトリン」と呼ばれます。</p>
+    </li>
+  </ul>
+
+  <a class="back" href="column.html">コラムにもどる</a>
+</main>
+
+<footer>
+  <p>&copy; 2026 政治学ノート</p>
+</footer>
+
+</body>
+</html>
