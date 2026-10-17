@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>このサイトについて | 政治学ノート</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Old+Mincho:wght@400;700;900&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#17254a;
+  --navy-deep:#0f1a36;
+  --gray-900:#3a3f4a;
+  --gray-600:#6b7280;
+  --gray-300:#c4c8d0;
+  --gray-100:#e9ebef;
+  --paper:#f3f4f6;
+  --serif:"Zen Old Mincho","Hiragino Mincho ProN","Yu Mincho",serif;
+  --sans:"Zen Kaku Gothic New","Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--sans);background:var(--paper);color:var(--gray-900);line-height:1.8}
+a{color:inherit}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #8fa6e0;outline-offset:3px}
+
+header{background:var(--navy-deep);color:#fff}
+.bar{max-width:960px;margin:0 auto;padding:14px 20px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px}
+.logo{font-family:var(--serif);font-weight:900;font-size:1.25rem;text-decoration:none;letter-spacing:.08em}
+nav ul{list-style:none;display:flex;gap:22px;flex-wrap:wrap}
+nav a{text-decoration:none;font-size:.95rem;color:var(--gray-300);padding:4px 0;border-bottom:2px solid transparent}
+nav a:hover,nav a[aria-current]{color:#fff;border-bottom-color:var(--gray-300)}
+
+.title{background:linear-gradient(var(--navy-deep),var(--navy));color:#fff;text-align:center;padding:40px 20px 44px}
+.title h1{font-family:var(--serif);font-weight:900;font-size:clamp(1.8rem,5vw,2.6rem);letter-spacing:.14em}
+.title p{margin-top:8px;color:var(--gray-300)}
+
+main{max-width:900px;margin:0 auto;padding:0 20px}
+section{padding:48px 0 4px}
+h2{font-family:var(--serif);font-weight:700;font-size:1.4rem;color:var(--navy);padding-left:14px;border-left:6px solid var(--navy);margin-bottom:18px;line-height:1.4}
+.lead{max-width:40em}
+.lead+.lead{margin-top:10px}
+
+/* リンクカード */
+.link-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.link-card{display:flex;align-items:center;gap:14px;text-decoration:none;background:#fff;border:1px solid var(--gray-300);border-left:5px solid var(--navy);padding:14px 16px}
+.link-card:hover{background:var(--gray-100)}
+.link-icon{font-size:1.5rem;width:42px;height:42px;flex-shrink:0;display:flex;align-items:center;justify-content:center;background:var(--gray-100)}
+.link-text{flex:1;min-width:0}
+.link-name{display:block;font-weight:700;color:var(--navy)}
+.link-desc{display:block;font-size:.85rem;color:var(--gray-600);line-height:1.5}
+.link-arrow{color:var(--gray-600);font-size:1.3rem}
+
+/* フォーム */
+.form-card{background:#fff;border-top:4px solid var(--navy);padding:26px 28px}
+.form-intro{margin-bottom:20px}
+.form-group{margin-bottom:18px}
+.form-label{display:block;font-size:.9rem;font-weight:700;color:var(--navy);margin-bottom:6px}
+.required{color:#a33a4a}
+.form-input,.form-textarea{width:100%;font-family:var(--sans);font-size:1rem;color:var(--gray-900);background:var(--paper);border:1px solid var(--gray-300);padding:10px 14px}
+.form-input:focus,.form-textarea:focus{border-color:var(--navy);background:#fff}
+.form-textarea{min-height:140px;resize:vertical}
+.field-error{display:block;font-size:.85rem;color:#a33a4a;margin-top:4px}
+.form-submit{font-family:var(--sans);font-size:1rem;font-weight:700;letter-spacing:.1em;color:#fff;background:var(--navy);border:none;padding:11px 30px;cursor:pointer}
+.form-submit:hover{background:var(--navy-deep)}
+.form-submit:disabled{opacity:.5;cursor:not-allowed}
+.form-success{background:var(--gray-100);border-left:5px solid var(--navy);padding:14px 18px;margin-bottom:18px;color:var(--navy);font-weight:700}
+.form-error-global{background:#f6e6e8;border-left:5px solid #a33a4a;padding:12px 16px;margin-bottom:16px;color:#7a2531}
+
+.back{display:inline-block;margin-top:32px;color:var(--navy);font-weight:700}
+footer{margin-top:56px;background:var(--navy-deep);color:var(--gray-300);padding:28px 20px;font-size:.8rem;text-align:center}
+footer p{max-width:780px;margin:0 auto 8px}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="bar">
+    <a class="logo" href="index.html">政治学ノート</a>
+    <nav aria-label="メインメニュー">
+      <ul>
+        <li><a href="index.html">ホーム</a></li>
+        <li><a href="blog.html">勉強ログ</a></li>
+        <li><a href="column.html">コラム</a></li>
+        <li><a href="about.html" aria-current="page">このサイトについて</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<div class="title">
+  <h1>このサイトについて</h1>
+  <p>サイトの紹介と、リンク・お問い合わせ</p>
+</div>
+
+<main>
+  <section aria-labelledby="site-h">
+    <h2 id="site-h">政治学ノートとは</h2>
+    <p class="lead">政治学を勉強する中で学んだことを、ノートがわりに残していくサイトです。勉強の進み具合は「勉強ログ」に、漫画やイラスト、4コマ、コラムは「コラム」に、人物の紹介は「政治の人物図鑑」にまとめています。</p>
+    <p class="lead">個人の勉強の記録なので、内容に間違いや足りない点があるかもしれません。お気づきの点があれば、下のフォームから教えてください。</p>
+  </section>
+
+  <section aria-labelledby="who-h">
+    <h2 id="who-h">運営者</h2>
+    <p class="lead">Azalea72（りっちゃん）。漫画やイラストを描きながら、いろいろな分野の勉強サイトを作っています。</p>
+  </section>
+
+  <section aria-labelledby="l1-h">
+    <h2 id="l1-h">漫画・イラスト掲載サイト</h2>
+    <div class="link-grid">
+      <a class="link-card" href="https://rookie.shonenjump.com/users/14728546961183734555" target="_blank" rel="noopener">
+        <div class="link-icon" aria-hidden="true">📚</div>
+        <div class="link-text"><span class="link-name">ジャンプルーキー</span><span class="link-desc">オリジナル漫画を掲載中</span></div>
+        <span class="link-arrow" aria-hidden="true">›</span>
+      </a>
+      <a class="link-card" href="https://www.pixiv.net/users/105728284" target="_blank" rel="noopener">
+        <div class="link-icon" aria-hidden="true">🎨</div>
+        <div class="link-text"><span class="link-name">Pixiv</span><span class="link-desc">二次創作はこちらに掲載</span></div>
+        <span class="link-arrow" aria-hidden="true">›</span>
+      </a>
+    </div>
+  </section>
+
+  <section aria-labelledby="l2-h">
+    <h2 id="l2-h">SNS・その他</h2>
+    <div class="link-grid">
+      <a class="link-card" href="https://bsky.app/profile/azaleaazalea88.bsky.social" target="_blank" rel="noopener">
+        <div class="link-icon" aria-hidden="true">🦋</div>
+        <div class="link-text"><span class="link-name">Bluesky</span><span class="link-desc">近況・作品のお知らせ</span></div>
+        <span class="link-arrow" aria-hidden="true">›</span>
+      </a>
+      <a class="link-card" href="https://www.youtube.com/@LilyPopins0512" target="_blank" rel="noopener">
+        <div class="link-icon" aria-hidden="true">🎬</div>
+        <div class="link-text"><span class="link-name">YouTube（リリポピ）</span><span class="link-desc">動画チャンネル</span></div>
+        <span class="link-arrow" aria-hidden="true">›</span>
+      </a>
+      <a class="link-card" href="https://lilipopi.github.io/lilypopins/" target="_blank" rel="noopener">
+        <div class="link-icon" aria-hidden="true">🌸</div>
+        <div class="link-text"><span class="link-name">リリポピのホームページ</span><span class="link-desc">別サイト</span></div>
+        <span class="link-arrow" aria-hidden="true">›</span>
+      </a>
+    </div>
+  </section>
+
+  <section aria-labelledby="l3-h">
+    <h2 id="l3-h">Azalea72のホームページ</h2>
+    <div class="link-grid">
+      <a class="link-card" href="https://azaleacreativeroom888.github.io/storyreviewazalea/" target="_blank" rel="noopener">
+        <div class="link-icon" aria-hidden="true">📖</div>
+        <div class="link-text"><span class="link-name">書評サイト</span><span class="link-desc">本・アニメ・映画・ゲーム・小説の備忘録</span></div>
+        <span class="link-arrow" aria-hidden="true">›</span>
+      </a>
+      <a class="link-card" href="https://azaleacreativeroom888.github.io/fan-english/" target="_blank" rel="noopener">
+        <div class="link-icon" aria-hidden="true">🍔</div>
+        <div class="link-text"><span class="link-name">英語サイト（English Site）</span><span class="link-desc">英語話者と英語学習者に向けたサイト</span></div>
+        <span class="link-arrow" aria-hidden="true">›</span>
+      </a>
+      <a class="link-card" href="https://azaleacreativeroom888.github.io/fan-watercolor/" target="_blank" rel="noopener">
+        <div class="link-icon" aria-hidden="true">☁️</div>
+        <div class="link-text"><span class="link-name">水彩画サイト</span><span class="link-desc">水彩画掲載</span></div>
+        <span class="link-arrow" aria-hidden="true">›</span>
+      </a>
+    </div>
+  </section>
+
+  <section aria-labelledby="c-h">
+    <h2 id="c-h">お問い合わせフォーム</h2>
+    <div class="form-card">
+      <p class="form-intro">ご質問・ご感想・間違いのご指摘などはこちらからどうぞ。<br>Gmailで受け取り、返信いたします。</p>
+
+      <div data-fs-success class="form-success" style="display:none;">
+        <p>メッセージを送信しました。ありがとうございます！</p>
+      </div>
+      <div data-fs-error class="form-error-global" style="display:none;"></div>
+
+      <form id="contact-form" action="https://formspree.io/f/maqvpvoz" method="POST">
+        <div class="form-group">
+          <label class="form-label" for="name">お名前</label>
+          <input class="form-input" type="text" id="name" name="name" placeholder="お名前" autocomplete="name">
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="email">メールアドレス <span class="required">*</span></label>
+          <input class="form-input" type="email" id="email" name="email" data-fs-field placeholder="example@email.com" autocomplete="email" required>
+          <span data-fs-error="email" class="field-error"></span>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="message">メッセージ <span class="required">*</span></label>
+          <textarea class="form-textarea" id="message" name="message" data-fs-field placeholder="メッセージを入力してください" rows="6" required></textarea>
+          <span data-fs-error="message" class="field-error"></span>
+        </div>
+        <button class="form-submit" type="submit" data-fs-submit-btn>送信する</button>
+      </form>
+    </div>
+  </section>
+
+  <a class="back" href="index.html">ホームにもどる</a>
+</main>
+
+<footer>
+  <p>当サイトに掲載されている画像・文章・作品について、AI学習への利用、トレース（トレパク）、無断転載、二次利用を禁止します。スクリーンショットの転載・無断引用はご遠慮ください。</p>
+  <p>Please refrain from using any images, text, or works on this website for AI training, tracing, unauthorized reproduction, redistribution, or secondary use.</p>
+  <p>&copy; 2026 政治学ノート</p>
+</footer>
+
+<script>
+  window.formspree = window.formspree || function () { (formspree.q = formspree.q || []).push(arguments); };
+  formspree('initForm', { formElement: '#contact-form', formId: 'maqvpvoz' });
+</script>
+<script src="https://unpkg.com/@formspree/ajax@1" defer></script>
+
+</body>
+</html>
