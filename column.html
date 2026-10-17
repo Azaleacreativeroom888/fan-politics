@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>コラム | 政治学ノート</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Old+Mincho:wght@400;700;900&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#17254a;
+  --navy-deep:#0f1a36;
+  --gray-900:#3a3f4a;
+  --gray-600:#6b7280;
+  --gray-300:#c4c8d0;
+  --gray-100:#e9ebef;
+  --paper:#f3f4f6;
+  --serif:"Zen Old Mincho","Hiragino Mincho ProN","Yu Mincho",serif;
+  --sans:"Zen Kaku Gothic New","Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--sans);background:var(--paper);color:var(--gray-900);line-height:1.8}
+a{color:inherit}
+a:focus-visible{outline:3px solid #8fa6e0;outline-offset:3px}
+
+header{background:var(--navy-deep);color:#fff}
+.bar{max-width:960px;margin:0 auto;padding:14px 20px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px}
+.logo{font-family:var(--serif);font-weight:900;font-size:1.25rem;text-decoration:none;letter-spacing:.08em}
+nav ul{list-style:none;display:flex;gap:22px;flex-wrap:wrap}
+nav a{text-decoration:none;font-size:.95rem;color:var(--gray-300);padding:4px 0;border-bottom:2px solid transparent}
+nav a:hover,nav a[aria-current]{color:#fff;border-bottom-color:var(--gray-300)}
+
+.title{background:linear-gradient(var(--navy-deep),var(--navy));color:#fff;text-align:center;padding:40px 20px 44px}
+.title h1{font-family:var(--serif);font-weight:900;font-size:clamp(1.8rem,5vw,2.6rem);letter-spacing:.14em}
+.title p{margin-top:8px;color:var(--gray-300)}
+
+main{max-width:960px;margin:0 auto;padding:0 20px}
+section{padding:52px 0 8px}
+h2{font-family:var(--serif);font-weight:700;font-size:1.5rem;color:var(--navy);padding-left:14px;border-left:6px solid var(--navy);margin-bottom:10px;line-height:1.4}
+.note{color:var(--gray-600);font-size:.9rem;margin-bottom:22px}
+
+/* 4コマ */
+.yonkoma{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;list-style:none;max-width:860px}
+.panel{background:#fff;border:3px solid var(--navy-deep);aspect-ratio:3/4;display:flex;flex-direction:column;justify-content:space-between;padding:10px}
+.panel b{font-family:var(--serif);color:var(--navy);font-size:.9rem}
+.panel span{font-size:.85rem;line-height:1.5}
+@media(max-width:640px){.yonkoma{grid-template-columns:repeat(2,1fr)}}
+
+/* イラスト・漫画 */
+.works{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;list-style:none}
+.work{background:#fff;border:1px solid var(--gray-300)}
+.work .img{aspect-ratio:4/3;background:var(--gray-100);display:flex;align-items:center;justify-content:center;color:var(--gray-600);font-size:.85rem}
+.work .img img{width:100%;height:100%;object-fit:cover;display:block}
+.work p{padding:10px 14px;font-size:.95rem}
+
+/* 小論文 */
+.essay{background:#fff;border-top:4px solid var(--navy);padding:28px 28px 24px;max-width:720px}
+.essay time{font-size:.85rem;color:var(--gray-600)}
+.essay h3{font-family:var(--serif);font-size:1.4rem;color:var(--navy);margin:2px 0 14px;line-height:1.5}
+.essay p+p{margin-top:12px}
+
+/* 特集リンクボックス */
+.feature{display:block;margin-top:40px;max-width:720px;text-decoration:none;background:var(--navy);color:#fff;border-left:8px solid var(--gray-300);padding:22px 26px}
+.feature:hover{background:var(--navy-deep)}
+.feature small{display:block;color:var(--gray-300);font-size:.85rem}
+.feature strong{display:block;font-family:var(--serif);font-size:1.5rem;letter-spacing:.08em;line-height:1.5}
+.feature span{display:block;margin-top:4px;color:var(--gray-300);font-size:.95rem}
+
+.back{display:inline-block;margin-top:28px;color:var(--navy);font-weight:700}
+footer{margin-top:64px;background:var(--navy-deep);color:var(--gray-300);text-align:center;padding:28px 20px;font-size:.85rem}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="bar">
+    <a class="logo" href="index.html">政治学ノート</a>
+    <nav aria-label="メインメニュー">
+      <ul>
+        <li><a href="index.html">ホーム</a></li>
+        <li><a href="blog.html">勉強ログ</a></li>
+        <li><a href="column.html" aria-current="page">コラム</a></li>
+        <li><a href="about.html">このサイトについて</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<div class="title">
+  <h1>コラム</h1>
+  <p>漫画・イラスト・4コマ、そして短い小論文。勉強のあいまの読みものです。</p>
+</div>
+
+<main>
+  <a class="feature" href="report1.html">
+    <small>特集ページ</small>
+    <strong>政治の人物図鑑</strong>
+    <span>政治にまつわる人物を、一人ずつ紹介します。</span>
+  </a>
+
+  <section aria-labelledby="y-h">
+    <h2 id="y-h">4コマ「国会は今日もにぎやか」</h2>
+    <p class="note">仮の4コマです。各コマの文章を、描いた絵（&lt;img&gt;）に差し替えてください。</p>
+    <ol class="yonkoma">
+      <li class="panel"><b>起</b><span>「今日の授業は国会のしくみです」</span></li>
+      <li class="panel"><b>承</b><span>「法律は衆議院と参議院の両方で決まるんだね」</span></li>
+      <li class="panel"><b>転</b><span>「でも衆議院が優先される場面もあるらしい」</span></li>
+      <li class="panel"><b>結</b><span>「……あとで図にまとめよう」</span></li>
+    </ol>
+  </section>
+
+  <section aria-labelledby="w-h">
+    <h2 id="w-h">漫画・イラスト</h2>
+    <p class="note">政治学にちなんだ作品を置く場所です。画像は&lt;img&gt;に差し替えてください。</p>
+    <ul class="works">
+      <li class="work"><div class="img">イラスト 1</div><p>国会議事堂のスケッチ</p></li>
+      <li class="work"><div class="img">イラスト 2</div><p>三権分立の図解イラスト</p></li>
+      <li class="work"><div class="img">漫画 1</div><p>選挙の日の一コマ漫画</p></li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="e-h">
+    <h2 id="e-h">小論文</h2>
+    <p class="note">勉強したことを、短い文章にまとめています。</p>
+    <article class="essay">
+      <time datetime="2026-10-08">2026.10.08</time>
+      <h3>なぜ私たちは投票に行くのか</h3>
+      <p>一票で選挙の結果が変わることは、めったにありません。それでも投票に行く人が多いのはなぜでしょうか。政治学では、これを「投票のパラドックス」と呼んで考えてきました。</p>
+      <p>投票には手間がかかるのに、自分の一票が結果を動かす確率はとても小さい。損得だけで考えれば、行かないほうが合理的に見えます。けれど実際には、多くの人が「市民としての義務だから」「意思を示したいから」といった理由で投票所へ向かいます。</p>
+      <p>私は、投票を結果を変える手段としてだけでなく、社会の一員としての意思表示だと考えたいです。小さな一票が集まって、はじめて政治は動きます。これからも、こうした身近な疑問から政治学を学んでいきたいです。</p>
+    </article>
+  </section>
+
+  <a class="back" href="index.html">ホームにもどる</a>
+</main>
+
+<footer>
+  <p>&copy; 2026 政治学ノート</p>
+</footer>
+
+</body>
+</html>
